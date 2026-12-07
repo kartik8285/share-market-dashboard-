@@ -32,3 +32,7 @@ Created By
 Kartik Kumar Dwivedi
 
 Project: Share Market Analysis using Power BI
+
+## Dashboard Preview
+
+![Share Market Dashboard](share%20market%20dashboard%20.jpeg)
